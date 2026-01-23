@@ -1,5 +1,6 @@
-🌿 **Acervo Digital Icatu**
+###🌿**Acervo Digital Icatu** ###
 Tecnologia como Ferramenta de Preservação Cultural
+
 **📌 Projeto de Extensão**
 
 Projeto de Extensão: Acervo Digital: O Uso da Tecnologia na Preservação da História e Cultura Indígena da Aldeia Icatu
@@ -74,3 +75,26 @@ Visual Studio Code
 Estrutura mobile multiplataforma
 
 O projeto foi inicialmente estruturado com auxílio do FlutterFlow e posteriormente adaptado para desenvolvimento nativo em Flutter.
+
+**🌎 Relevância Acadêmica e Cultural**
+
+Este projeto integra:
+
+Extensão universitária
+
+Inclusão digital
+
+Preservação cultural
+
+Tecnologia social
+
+Educação intercultural
+
+Ele demonstra como a Engenharia da Computação pode atuar além do mercado tradicional, promovendo impacto social real por meio da tecnologia.
+
+**👩‍💻 Desenvolvimento**
+
+Desenvolvido por *Analice Rodrigues Andrade*
+Curso: Engenharia da Computação
+
+Projeto realizado em parceria com a Aldeia Icatu e IFSP – Campus Birigui.
