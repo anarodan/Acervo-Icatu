@@ -1,4 +1,5 @@
-###🌿**Acervo Digital Icatu** ###
+## 🌿 Acervo Digital Icatu ##
+
 Tecnologia como Ferramenta de Preservação Cultural
 
 **📌 Projeto de Extensão**
