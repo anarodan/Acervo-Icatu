@@ -3,11 +3,10 @@ import 'package:go_router/go_router.dart';
 import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
-import 'dart:ui';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
-import 'Principal.dart';
+import 'principal.dart';
 import 'fotografias_model.dart';
 export 'fotografias_model.dart';
 
@@ -48,14 +47,14 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
       },
       child: Scaffold(
         key: scaffoldKey,
-        backgroundColor: Color(0xFFFFF5E8),
+        backgroundColor: const Color(0xFFFFF5E8),
         appBar: AppBar(
-          backgroundColor: Color(0xFFFFF5E8),
+          backgroundColor: const Color(0xFFFFF5E8),
           automaticallyImplyLeading: false,
           leading: FlutterFlowIconButton(
             borderRadius: 20,
             buttonSize: 40,
-            icon: Icon(
+            icon: const Icon(
               Icons.west,
             ),
             onPressed: () async {
@@ -63,7 +62,7 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
             },
           ),
           title: Padding(
-            padding: EdgeInsetsDirectional.fromSTEB(0, 8, 0, 8),
+            padding: const EdgeInsetsDirectional.fromSTEB(0, 8, 0, 8),
             child: Column(
               mainAxisSize: MainAxisSize.max,
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -87,7 +86,7 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
                       ),
                 ),
                 Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(0, 4, 0, 0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(0, 4, 0, 0),
                   child: Text(
                     'Imagens que contam nossa história ',
                     style: FlutterFlowTheme.of(context).bodyMedium.override(
@@ -114,7 +113,7 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
               ],
             ),
           ),
-          actions: [],
+          actions: const [],
           centerTitle: false,
           elevation: 0,
         ),
@@ -125,7 +124,7 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
               mainAxisSize: MainAxisSize.max,
               children: [
                 Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(16, 0, 16, 0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(16, 0, 16, 0),
                   child: Container(
                     width: double.infinity,
                     height: 200,
@@ -137,7 +136,7 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
                           'https://images.unsplash.com/photo-1655178353433-2e774ba32ff4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0NTYyMDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NjIzMDM2ODV8&ixlib=rb-4.1.0&q=80&w=1080',
                         ).image,
                       ),
-                      boxShadow: [
+                      boxShadow: const [
                         BoxShadow(
                           blurRadius: 8,
                           color: Color(0x33000000),
@@ -159,7 +158,7 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
                             'assets/images/1-m3a2.jpg',
                           ).image,
                         ),
-                        gradient: LinearGradient(
+                        gradient: const LinearGradient(
                           colors: [Colors.transparent, Color(0x80000000)],
                           stops: [0, 1],
                           begin: AlignmentDirectional(0, -1),
@@ -168,7 +167,7 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
                         borderRadius: BorderRadius.circular(16),
                       ),
                       child: Padding(
-                        padding: EdgeInsets.all(20),
+                        padding: const EdgeInsets.all(20),
                         child: Column(
                           mainAxisSize: MainAxisSize.max,
                           mainAxisAlignment: MainAxisAlignment.end,
@@ -195,7 +194,7 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
                             ),
                             Padding(
                               padding:
-                                  EdgeInsetsDirectional.fromSTEB(0, 4, 0, 0),
+                                  const EdgeInsetsDirectional.fromSTEB(0, 4, 0, 0),
                               child: Text(
                                 'Preservando nossa terra ancestral',
                                 style: FlutterFlowTheme.of(context)
@@ -209,7 +208,7 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
                                             .bodyMedium
                                             .fontStyle,
                                       ),
-                                      color: Color(0xCCFFFFFF),
+                                      color: const Color(0xCCFFFFFF),
                                       letterSpacing: 0.0,
                                       fontWeight: FlutterFlowTheme.of(context)
                                           .bodyMedium
@@ -227,10 +226,10 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
                   ),
                 ),
                 Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(16, 0, 16, 0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(16, 0, 16, 0),
                   child: GridView(
                     padding: EdgeInsets.zero,
-                    gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                    gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
                       crossAxisCount: 1,
                       crossAxisSpacing: 12,
                       mainAxisSpacing: 16,
@@ -241,11 +240,11 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
                     scrollDirection: Axis.vertical,
                     children: [
                       Padding(
-                        padding: EdgeInsets.all(8),
+                        padding: const EdgeInsets.all(8),
                         child: Container(
                           decoration: BoxDecoration(
                             color: Colors.white,
-                            boxShadow: [
+                            boxShadow: const [
                               BoxShadow(
                                 blurRadius: 6,
                                 color: Color(0x22000000),
@@ -258,7 +257,7 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
                             borderRadius: BorderRadius.circular(12),
                           ),
                           child: Padding(
-                            padding: EdgeInsets.all(16),
+                            padding: const EdgeInsets.all(16),
                             child: Column(
                               mainAxisSize: MainAxisSize.max,
                               children: [
@@ -301,11 +300,11 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
                         ),
                       ),
                       Padding(
-                        padding: EdgeInsets.all(8),
+                        padding: const EdgeInsets.all(8),
                         child: Container(
                           decoration: BoxDecoration(
                             color: Colors.white,
-                            boxShadow: [
+                            boxShadow: const [
                               BoxShadow(
                                 blurRadius: 6,
                                 color: Color(0x22000000),
@@ -318,7 +317,7 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
                             borderRadius: BorderRadius.circular(12),
                           ),
                           child: Padding(
-                            padding: EdgeInsets.all(16),
+                            padding: const EdgeInsets.all(16),
                             child: Column(
                               mainAxisSize: MainAxisSize.max,
                               children: [
@@ -361,11 +360,11 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
                         ),
                       ),
                       Padding(
-                        padding: EdgeInsets.all(8),
+                        padding: const EdgeInsets.all(8),
                         child: Container(
                           decoration: BoxDecoration(
                             color: Colors.white,
-                            boxShadow: [
+                            boxShadow: const [
                               BoxShadow(
                                 blurRadius: 6,
                                 color: Color(0x22000000),
@@ -378,7 +377,7 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
                             borderRadius: BorderRadius.circular(12),
                           ),
                           child: Padding(
-                            padding: EdgeInsets.all(16),
+                            padding: const EdgeInsets.all(16),
                             child: Column(
                               mainAxisSize: MainAxisSize.max,
                               children: [
@@ -421,11 +420,11 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
                         ),
                       ),
                       Padding(
-                        padding: EdgeInsets.all(8),
+                        padding: const EdgeInsets.all(8),
                         child: Container(
                           decoration: BoxDecoration(
                             color: Colors.white,
-                            boxShadow: [
+                            boxShadow: const [
                               BoxShadow(
                                 blurRadius: 6,
                                 color: Color(0x22000000),
@@ -438,7 +437,7 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
                             borderRadius: BorderRadius.circular(12),
                           ),
                           child: Padding(
-                            padding: EdgeInsets.all(16),
+                            padding: const EdgeInsets.all(16),
                             child: Column(
                               mainAxisSize: MainAxisSize.max,
                               children: [
@@ -481,13 +480,13 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
                         ),
                       ),
                       Padding(
-                        padding: EdgeInsets.all(8),
+                        padding: const EdgeInsets.all(8),
                         child: Container(
                           width: MediaQuery.sizeOf(context).width * 3,
                           height: MediaQuery.sizeOf(context).height * 2.579,
                           decoration: BoxDecoration(
                             color: Colors.white,
-                            boxShadow: [
+                            boxShadow: const [
                               BoxShadow(
                                 blurRadius: 6,
                                 color: Color(0x22000000),
@@ -500,7 +499,7 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
                             borderRadius: BorderRadius.circular(12),
                           ),
                           child: Padding(
-                            padding: EdgeInsets.all(16),
+                            padding: const EdgeInsets.all(16),
                             child: Column(
                               mainAxisSize: MainAxisSize.max,
                               children: [
@@ -543,11 +542,11 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
                         ),
                       ),
                       Padding(
-                        padding: EdgeInsets.all(8),
+                        padding: const EdgeInsets.all(8),
                         child: Container(
                           decoration: BoxDecoration(
                             color: Colors.white,
-                            boxShadow: [
+                            boxShadow: const [
                               BoxShadow(
                                 blurRadius: 6,
                                 color: Color(0x22000000),
@@ -560,7 +559,7 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
                             borderRadius: BorderRadius.circular(12),
                           ),
                           child: Padding(
-                            padding: EdgeInsets.all(16),
+                            padding: const EdgeInsets.all(16),
                             child: Column(
                               mainAxisSize: MainAxisSize.max,
                               children: [
@@ -603,11 +602,11 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
                         ),
                       ),
                       Padding(
-                        padding: EdgeInsets.all(8),
+                        padding: const EdgeInsets.all(8),
                         child: Container(
                           decoration: BoxDecoration(
                             color: Colors.white,
-                            boxShadow: [
+                            boxShadow: const [
                               BoxShadow(
                                 blurRadius: 6,
                                 color: Color(0x22000000),
@@ -620,7 +619,7 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
                             borderRadius: BorderRadius.circular(12),
                           ),
                           child: Padding(
-                            padding: EdgeInsets.all(16),
+                            padding: const EdgeInsets.all(16),
                             child: Column(
                               mainAxisSize: MainAxisSize.max,
                               children: [
@@ -663,11 +662,11 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
                         ),
                       ),
                       Padding(
-                        padding: EdgeInsets.all(8),
+                        padding: const EdgeInsets.all(8),
                         child: Container(
                           decoration: BoxDecoration(
                             color: Colors.white,
-                            boxShadow: [
+                            boxShadow: const [
                               BoxShadow(
                                 blurRadius: 6,
                                 color: Color(0x22000000),
@@ -680,7 +679,7 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
                             borderRadius: BorderRadius.circular(12),
                           ),
                           child: Padding(
-                            padding: EdgeInsets.all(16),
+                            padding: const EdgeInsets.all(16),
                             child: Column(
                               mainAxisSize: MainAxisSize.max,
                               children: [
@@ -723,11 +722,11 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
                         ),
                       ),
                       Padding(
-                        padding: EdgeInsets.all(8),
+                        padding: const EdgeInsets.all(8),
                         child: Container(
                           decoration: BoxDecoration(
                             color: Colors.white,
-                            boxShadow: [
+                            boxShadow: const [
                               BoxShadow(
                                 blurRadius: 6,
                                 color: Color(0x22000000),
@@ -740,7 +739,7 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
                             borderRadius: BorderRadius.circular(12),
                           ),
                           child: Padding(
-                            padding: EdgeInsets.all(16),
+                            padding: const EdgeInsets.all(16),
                             child: Column(
                               mainAxisSize: MainAxisSize.max,
                               children: [
@@ -786,9 +785,9 @@ class _FotografiasWidgetState extends State<FotografiasWidget> {
                   ),
                 ),
               ]
-                  .divide(SizedBox(height: 16))
-                  .addToStart(SizedBox(height: 8))
-                  .addToEnd(SizedBox(height: 24)),
+                  .divide(const SizedBox(height: 16))
+                  .addToStart(const SizedBox(height: 8))
+                  .addToEnd(const SizedBox(height: 24)),
             ),
           ),
         ),

@@ -3,18 +3,17 @@ import 'package:go_router/go_router.dart';
 import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
-import 'dart:ui';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
-import 'ArtesanatoArgila.dart';
-import 'ArtesanatoCesto.dart';
-import 'ArtesanatoCocar.dart';
-import 'ArtesanatoMaraca.dart';
-import 'ArtesanatoPauChuva.dart';
-import 'ArtesanatoPulseira.dart';
-import 'ArtesanatoTatu.dart';
-import 'Principal.dart';
+import 'artesanato_argila.dart';
+import 'artesanato_cesto.dart';
+import 'artesanato_cocar.dart';
+import 'artesanato_maraca.dart';
+import 'artesanato_pau_chuva.dart';
+import 'artesanato_pulseira.dart';
+import 'artesanato_tatu.dart';
+import 'principal.dart';
 import 'artesanato_model.dart';
 export 'artesanato_model.dart';
 
@@ -55,15 +54,15 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
       },
       child: Scaffold(
         key: scaffoldKey,
-        backgroundColor: Color(0xFFFFF5E8),
+        backgroundColor: const Color(0xFFFFF5E8),
         appBar: AppBar(
-          backgroundColor: Color(0xFFFFF5E8),
+          backgroundColor: const Color(0xFFFFF5E8),
           automaticallyImplyLeading: false,
           leading: FlutterFlowIconButton(
             borderRadius: 8,
             buttonSize: 40,
-            fillColor: Color(0xFFFFF5E8),
-            icon: Icon(
+            fillColor: const Color(0xFFFFF5E8),
+            icon: const Icon(
               Icons.arrow_back,
               color: Color(0xFF8B4513),
               size: 24,
@@ -79,10 +78,10 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                 width: 40,
                 height: 40,
                 decoration: BoxDecoration(
-                  color: Color(0xFF8B4513),
+                  color: const Color(0xFF8B4513),
                   borderRadius: BorderRadius.circular(8),
                 ),
-                child: Align(
+                child: const Align(
                   alignment: AlignmentDirectional(0, 0),
                   child: Icon(
                     Icons.palette,
@@ -104,7 +103,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                 .titleMedium
                                 .fontStyle,
                           ),
-                          color: Color(0xFF8B4513),
+                          color: const Color(0xFF8B4513),
                           fontSize: 18,
                           letterSpacing: 0.0,
                           fontWeight: FontWeight.w600,
@@ -124,7 +123,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                 .bodySmall
                                 .fontStyle,
                           ),
-                          color: Color(0xFFA0522D),
+                          color: const Color(0xFFA0522D),
                           fontSize: 12,
                           letterSpacing: 0.0,
                           fontWeight:
@@ -135,9 +134,9 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                   ),
                 ],
               ),
-            ].divide(SizedBox(width: 12)),
+            ].divide(const SizedBox(width: 12)),
           ),
-          actions: [],
+          actions: const [],
           centerTitle: false,
           elevation: 0,
         ),
@@ -148,7 +147,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
               mainAxisSize: MainAxisSize.max,
               children: [
                 Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(20, 0, 20, 0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(20, 0, 20, 0),
                   child: Column(
                     mainAxisSize: MainAxisSize.max,
                     crossAxisAlignment: CrossAxisAlignment.center,
@@ -164,7 +163,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                         .headlineLarge
                                         .fontStyle,
                                   ),
-                                  color: Color(0xFF8B4513),
+                                  color: const Color(0xFF8B4513),
                                   fontSize: 28,
                                   letterSpacing: 0.0,
                                   fontWeight: FontWeight.bold,
@@ -174,7 +173,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                 ),
                       ),
                       Padding(
-                        padding: EdgeInsetsDirectional.fromSTEB(10, 0, 10, 0),
+                        padding: const EdgeInsetsDirectional.fromSTEB(10, 0, 10, 0),
                         child: Text(
                           'Beleza, tradição e saber transmitido de geração em geração',
                           textAlign: TextAlign.center,
@@ -188,7 +187,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                           .bodyMedium
                                           .fontStyle,
                                     ),
-                                    color: Color(0xFFA0522D),
+                                    color: const Color(0xFFA0522D),
                                     fontSize: 16,
                                     letterSpacing: 0.0,
                                     fontWeight: FlutterFlowTheme.of(context)
@@ -201,11 +200,11 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                   ),
                         ),
                       ),
-                    ].divide(SizedBox(height: 8)),
+                    ].divide(const SizedBox(height: 8)),
                   ),
                 ),
                 Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(20, 0, 20, 0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(20, 0, 20, 0),
                   child: Container(
                     width: double.infinity,
                     height: 200,
@@ -217,7 +216,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                           'https://images.unsplash.com/photo-1753164726333-e059225f3a1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0NTYyMDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NjIzMDMzOTZ8&ixlib=rb-4.1.0&q=80&w=1080',
                         ).image,
                       ),
-                      boxShadow: [
+                      boxShadow: const [
                         BoxShadow(
                           blurRadius: 8,
                           color: Color(0x33000000),
@@ -239,7 +238,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                             'assets/images/SaveClip.App_330332496_1682707495481633_4289851612559160959_n.jpg',
                           ).image,
                         ),
-                        gradient: LinearGradient(
+                        gradient: const LinearGradient(
                           colors: [Colors.transparent, Color(0x80000000)],
                           stops: [0, 1],
                           begin: AlignmentDirectional(0, -1),
@@ -248,7 +247,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                         borderRadius: BorderRadius.circular(16),
                       ),
                       child: Padding(
-                        padding: EdgeInsets.all(20),
+                        padding: const EdgeInsets.all(20),
                         child: Column(
                           mainAxisSize: MainAxisSize.max,
                           mainAxisAlignment: MainAxisAlignment.end,
@@ -306,7 +305,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                   ),
                 ),
                 Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(20, 0, 20, 0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(20, 0, 20, 0),
                   child: Column(
                     mainAxisSize: MainAxisSize.max,
                     crossAxisAlignment: CrossAxisAlignment.start,
@@ -320,7 +319,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                     .titleLarge
                                     .fontStyle,
                               ),
-                              color: Color(0xFF8B4513),
+                              color: const Color(0xFF8B4513),
                               fontSize: 22,
                               letterSpacing: 0.0,
                               fontWeight: FontWeight.w600,
@@ -331,7 +330,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                       ),
                       GridView(
                         padding: EdgeInsets.zero,
-                        gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                        gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
                           crossAxisCount: 2,
                           crossAxisSpacing: 16,
                           mainAxisSpacing: 16,
@@ -355,7 +354,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                               height: 200,
                               decoration: BoxDecoration(
                                 color: Colors.white,
-                                boxShadow: [
+                                boxShadow: const [
                                   BoxShadow(
                                     blurRadius: 6,
                                     color: Color(0x26000000),
@@ -368,7 +367,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                 borderRadius: BorderRadius.circular(12),
                               ),
                               child: Padding(
-                                padding: EdgeInsets.all(16),
+                                padding: const EdgeInsets.all(16),
                                 child: Column(
                                   mainAxisSize: MainAxisSize.max,
                                   children: [
@@ -382,7 +381,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                       ),
                                     ),
                                     Padding(
-                                      padding: EdgeInsets.all(12),
+                                      padding: const EdgeInsets.all(12),
                                       child: Column(
                                         mainAxisSize: MainAxisSize.max,
                                         crossAxisAlignment:
@@ -401,7 +400,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                                             .titleSmall
                                                             .fontStyle,
                                                   ),
-                                                  color: Color(0xFF8B4513),
+                                                  color: const Color(0xFF8B4513),
                                                   fontSize: 16,
                                                   letterSpacing: 0.0,
                                                   fontWeight: FontWeight.w600,
@@ -412,7 +411,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                                           .fontStyle,
                                                 ),
                                           ),
-                                        ].divide(SizedBox(height: 4)),
+                                        ].divide(const SizedBox(height: 4)),
                                       ),
                                     ),
                                   ],
@@ -434,7 +433,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                               height: 100,
                               decoration: BoxDecoration(
                                 color: Colors.white,
-                                boxShadow: [
+                                boxShadow: const [
                                   BoxShadow(
                                     blurRadius: 6,
                                     color: Color(0x26000000),
@@ -447,7 +446,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                 borderRadius: BorderRadius.circular(12),
                               ),
                               child: Padding(
-                                padding: EdgeInsets.all(16),
+                                padding: const EdgeInsets.all(16),
                                 child: Column(
                                   mainAxisSize: MainAxisSize.max,
                                   children: [
@@ -461,7 +460,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                       ),
                                     ),
                                     Padding(
-                                      padding: EdgeInsets.all(12),
+                                      padding: const EdgeInsets.all(12),
                                       child: Column(
                                         mainAxisSize: MainAxisSize.max,
                                         crossAxisAlignment:
@@ -480,7 +479,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                                             .titleSmall
                                                             .fontStyle,
                                                   ),
-                                                  color: Color(0xFF8B4513),
+                                                  color: const Color(0xFF8B4513),
                                                   fontSize: 16,
                                                   letterSpacing: 0.0,
                                                   fontWeight: FontWeight.w600,
@@ -491,7 +490,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                                           .fontStyle,
                                                 ),
                                           ),
-                                        ].divide(SizedBox(height: 4)),
+                                        ].divide(const SizedBox(height: 4)),
                                       ),
                                     ),
                                   ],
@@ -513,7 +512,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                               height: 100,
                               decoration: BoxDecoration(
                                 color: Colors.white,
-                                boxShadow: [
+                                boxShadow: const [
                                   BoxShadow(
                                     blurRadius: 6,
                                     color: Color(0x26000000),
@@ -526,21 +525,21 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                 borderRadius: BorderRadius.circular(12),
                               ),
                               child: Padding(
-                                padding: EdgeInsets.all(16),
+                                padding: const EdgeInsets.all(16),
                                 child: Column(
                                   mainAxisSize: MainAxisSize.max,
                                   children: [
                                     ClipRRect(
                                       borderRadius: BorderRadius.circular(12),
                                       child: Image.asset(
-                                        'assets/images/Captura_de_tela_2025-12-08_171121.png',
+                                        'assets/images/Captura_de_tela_2025-12-08_171310.png',
                                         width: double.infinity,
                                         height: 120,
                                         fit: BoxFit.cover,
                                       ),
                                     ),
                                     Padding(
-                                      padding: EdgeInsets.all(12),
+                                      padding: const EdgeInsets.all(12),
                                       child: Column(
                                         mainAxisSize: MainAxisSize.max,
                                         crossAxisAlignment:
@@ -559,7 +558,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                                             .titleSmall
                                                             .fontStyle,
                                                   ),
-                                                  color: Color(0xFF8B4513),
+                                                  color: const Color(0xFF8B4513),
                                                   fontSize: 16,
                                                   letterSpacing: 0.0,
                                                   fontWeight: FontWeight.w600,
@@ -570,7 +569,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                                           .fontStyle,
                                                 ),
                                           ),
-                                        ].divide(SizedBox(height: 4)),
+                                        ].divide(const SizedBox(height: 4)),
                                       ),
                                     ),
                                   ],
@@ -592,7 +591,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                               height: 100,
                               decoration: BoxDecoration(
                                 color: Colors.white,
-                                boxShadow: [
+                                boxShadow: const [
                                   BoxShadow(
                                     blurRadius: 6,
                                     color: Color(0x26000000),
@@ -605,7 +604,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                 borderRadius: BorderRadius.circular(12),
                               ),
                               child: Padding(
-                                padding: EdgeInsets.all(16),
+                                padding: const EdgeInsets.all(16),
                                 child: Column(
                                   mainAxisSize: MainAxisSize.max,
                                   children: [
@@ -619,7 +618,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                       ),
                                     ),
                                     Padding(
-                                      padding: EdgeInsets.all(12),
+                                      padding: const EdgeInsets.all(12),
                                       child: Column(
                                         mainAxisSize: MainAxisSize.max,
                                         crossAxisAlignment:
@@ -638,7 +637,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                                             .titleSmall
                                                             .fontStyle,
                                                   ),
-                                                  color: Color(0xFF8B4513),
+                                                  color: const Color(0xFF8B4513),
                                                   fontSize: 16,
                                                   letterSpacing: 0.0,
                                                   fontWeight: FontWeight.w600,
@@ -649,7 +648,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                                           .fontStyle,
                                                 ),
                                           ),
-                                        ].divide(SizedBox(height: 4)),
+                                        ].divide(const SizedBox(height: 4)),
                                       ),
                                     ),
                                   ],
@@ -670,7 +669,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                               height: 100,
                               decoration: BoxDecoration(
                                 color: Colors.white,
-                                boxShadow: [
+                                boxShadow: const [
                                   BoxShadow(
                                     blurRadius: 6,
                                     color: Color(0x26000000),
@@ -683,7 +682,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                 borderRadius: BorderRadius.circular(12),
                               ),
                               child: Padding(
-                                padding: EdgeInsets.all(16),
+                                padding: const EdgeInsets.all(16),
                                 child: Column(
                                   mainAxisSize: MainAxisSize.max,
                                   children: [
@@ -697,7 +696,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                       ),
                                     ),
                                     Padding(
-                                      padding: EdgeInsets.all(12),
+                                      padding: const EdgeInsets.all(12),
                                       child: Column(
                                         mainAxisSize: MainAxisSize.max,
                                         crossAxisAlignment:
@@ -716,7 +715,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                                             .titleSmall
                                                             .fontStyle,
                                                   ),
-                                                  color: Color(0xFF8B4513),
+                                                  color: const Color(0xFF8B4513),
                                                   fontSize: 16,
                                                   letterSpacing: 0.0,
                                                   fontWeight: FontWeight.w600,
@@ -727,7 +726,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                                           .fontStyle,
                                                 ),
                                           ),
-                                        ].divide(SizedBox(height: 4)),
+                                        ].divide(const SizedBox(height: 4)),
                                       ),
                                     ),
                                   ],
@@ -749,7 +748,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                               height: 100,
                               decoration: BoxDecoration(
                                 color: Colors.white,
-                                boxShadow: [
+                                boxShadow: const [
                                   BoxShadow(
                                     blurRadius: 6,
                                     color: Color(0x26000000),
@@ -762,7 +761,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                 borderRadius: BorderRadius.circular(12),
                               ),
                               child: Padding(
-                                padding: EdgeInsets.all(16),
+                                padding: const EdgeInsets.all(16),
                                 child: Column(
                                   mainAxisSize: MainAxisSize.max,
                                   children: [
@@ -776,7 +775,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                       ),
                                     ),
                                     Padding(
-                                      padding: EdgeInsets.all(12),
+                                      padding: const EdgeInsets.all(12),
                                       child: Column(
                                         mainAxisSize: MainAxisSize.max,
                                         crossAxisAlignment:
@@ -795,7 +794,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                                             .titleSmall
                                                             .fontStyle,
                                                   ),
-                                                  color: Color(0xFF8B4513),
+                                                  color: const Color(0xFF8B4513),
                                                   fontSize: 16,
                                                   letterSpacing: 0.0,
                                                   fontWeight: FontWeight.w600,
@@ -806,7 +805,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                                           .fontStyle,
                                                 ),
                                           ),
-                                        ].divide(SizedBox(height: 4)),
+                                        ].divide(const SizedBox(height: 4)),
                                       ),
                                     ),
                                   ],
@@ -828,7 +827,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                               height: 100,
                               decoration: BoxDecoration(
                                 color: Colors.white,
-                                boxShadow: [
+                                boxShadow: const [
                                   BoxShadow(
                                     blurRadius: 6,
                                     color: Color(0x26000000),
@@ -841,7 +840,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                 borderRadius: BorderRadius.circular(12),
                               ),
                               child: Padding(
-                                padding: EdgeInsets.all(16),
+                                padding: const EdgeInsets.all(16),
                                 child: Column(
                                   mainAxisSize: MainAxisSize.max,
                                   children: [
@@ -855,7 +854,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                       ),
                                     ),
                                     Padding(
-                                      padding: EdgeInsets.all(12),
+                                      padding: const EdgeInsets.all(12),
                                       child: Column(
                                         mainAxisSize: MainAxisSize.max,
                                         crossAxisAlignment:
@@ -874,7 +873,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                                             .titleSmall
                                                             .fontStyle,
                                                   ),
-                                                  color: Color(0xFF8B4513),
+                                                  color: const Color(0xFF8B4513),
                                                   fontSize: 16,
                                                   letterSpacing: 0.0,
                                                   fontWeight: FontWeight.w600,
@@ -885,7 +884,7 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                                                           .fontStyle,
                                                 ),
                                           ),
-                                        ].divide(SizedBox(height: 4)),
+                                        ].divide(const SizedBox(height: 4)),
                                       ),
                                     ),
                                   ],
@@ -895,13 +894,13 @@ class _ArtesanatoWidgetState extends State<ArtesanatoWidget> {
                           ),
                         ],
                       ),
-                    ].divide(SizedBox(height: 16)),
+                    ].divide(const SizedBox(height: 16)),
                   ),
                 ),
               ]
-                  .divide(SizedBox(height: 24))
-                  .addToStart(SizedBox(height: 16))
-                  .addToEnd(SizedBox(height: 32)),
+                  .divide(const SizedBox(height: 24))
+                  .addToStart(const SizedBox(height: 16))
+                  .addToEnd(const SizedBox(height: 32)),
             ),
           ),
         ),

@@ -1,5 +1,5 @@
 import '/flutter_flow/flutter_flow_util.dart';
-import 'ArtesanatoPulseira.dart' show ArtesanatoPulseiraWidget;
+import 'artesanato_pulseira.dart' show ArtesanatoPulseiraWidget;
 import 'package:flutter/material.dart';
 
 class ArtesanatoPulseiraModel extends FlutterFlowModel<ArtesanatoPulseiraWidget> {

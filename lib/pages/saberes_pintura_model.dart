@@ -1,5 +1,5 @@
 import '/flutter_flow/flutter_flow_util.dart';
-import 'SaberesPintura.dart' show SaberesPinturaWidget;
+import 'saberes_pintura.dart' show SaberesPinturaWidget;
 import 'package:flutter/material.dart';
 
 class SaberesPinturaModel extends FlutterFlowModel<SaberesPinturaWidget> {

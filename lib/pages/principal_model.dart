@@ -1,5 +1,5 @@
 import '/flutter_flow/flutter_flow_util.dart';
-import 'Principal.dart' show PrincipalWidget;
+import 'principal.dart' show PrincipalWidget;
 import 'package:flutter/material.dart';
 
 class PrincipalModel extends FlutterFlowModel<PrincipalWidget> {

@@ -2,15 +2,14 @@ import 'package:go_router/go_router.dart';
 
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
-import 'dart:ui';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
-import 'Aldeia.dart';
-import 'Artesanato.dart';
-import 'Fotografias.dart';
-import 'Historia.dart';
-import 'Saberes.dart';
+import 'aldeia.dart';
+import 'artesanato.dart';
+import 'fotografias.dart';
+import 'historia.dart';
+import 'saberes.dart';
 import 'principal_model.dart';
 export 'principal_model.dart';
 
@@ -52,7 +51,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
       },
       child: Scaffold(
         key: scaffoldKey,
-        backgroundColor: Color(0xFFFFF5E8),
+        backgroundColor: const Color(0xFFFFF5E8),
         body: SafeArea(
           top: true,
           child: SingleChildScrollView(
@@ -62,7 +61,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                 Container(
                   width: double.infinity,
                   height: 200,
-                  decoration: BoxDecoration(
+                  decoration: const BoxDecoration(
                     gradient: LinearGradient(
                       colors: [Color(0xFFF38B1C), Color(0xFFFFAD33)],
                       stops: [0, 1],
@@ -71,7 +70,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                     ),
                   ),
                   child: Padding(
-                    padding: EdgeInsetsDirectional.fromSTEB(24, 40, 24, 24),
+                    padding: const EdgeInsetsDirectional.fromSTEB(24, 40, 24, 24),
                     child: Column(
                       mainAxisSize: MainAxisSize.max,
                       mainAxisAlignment: MainAxisAlignment.center,
@@ -99,7 +98,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                               ),
                         ),
                         Padding(
-                          padding: EdgeInsetsDirectional.fromSTEB(0, 8, 0, 0),
+                          padding: const EdgeInsetsDirectional.fromSTEB(0, 8, 0, 0),
                           child: Text(
                             'Preservando nossa cultura para as futuras gerações',
                             textAlign: TextAlign.center,
@@ -137,12 +136,12 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                   ),
                 ),
                 Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(24, 24, 24, 0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(24, 24, 24, 0),
                   child: Column(
                     mainAxisSize: MainAxisSize.max,
                     children: [
                       Padding(
-                        padding: EdgeInsetsDirectional.fromSTEB(0, 24, 0, 0),
+                        padding: const EdgeInsetsDirectional.fromSTEB(0, 24, 0, 0),
                         child: Row(
                           mainAxisSize: MainAxisSize.max,
                           mainAxisAlignment: MainAxisAlignment.spaceEvenly,
@@ -152,7 +151,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                               height: 164.28,
                               decoration: BoxDecoration(
                                 color: Colors.white,
-                                boxShadow: [
+                                boxShadow: const [
                                   BoxShadow(
                                     blurRadius: 8,
                                     color: Color(0x1A000000),
@@ -178,7 +177,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                         ),
                       ),
                       Padding(
-                        padding: EdgeInsetsDirectional.fromSTEB(0, 32, 0, 16),
+                        padding: const EdgeInsetsDirectional.fromSTEB(0, 32, 0, 16),
                         child: Text(
                           'Categorias',
                           style:
@@ -189,7 +188,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                                           .titleLarge
                                           .fontStyle,
                                     ),
-                                    color: Color(0xFF333333),
+                                    color: const Color(0xFF333333),
                                     fontSize: 22,
                                     letterSpacing: 0.0,
                                     fontWeight: FontWeight.w600,
@@ -201,7 +200,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                       ),
                       GridView(
                         padding: EdgeInsets.zero,
-                        gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                        gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
                           crossAxisCount: 2,
                           crossAxisSpacing: 16,
                           mainAxisSpacing: 16,
@@ -224,7 +223,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                               height: 100,
                               decoration: BoxDecoration(
                                 color: Colors.white,
-                                boxShadow: [
+                                boxShadow: const [
                                   BoxShadow(
                                     blurRadius: 8,
                                     color: Color(0x1A000000),
@@ -237,7 +236,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                                 borderRadius: BorderRadius.circular(16),
                               ),
                               child: Padding(
-                                padding: EdgeInsets.all(16),
+                                padding: const EdgeInsets.all(16),
                                 child: Column(
                                   mainAxisSize: MainAxisSize.max,
                                   mainAxisAlignment: MainAxisAlignment.center,
@@ -246,10 +245,10 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                                       width: 48,
                                       height: 48,
                                       decoration: BoxDecoration(
-                                        color: Color(0xFFF3E5F5),
+                                        color: const Color(0xFFF3E5F5),
                                         borderRadius: BorderRadius.circular(24),
                                       ),
-                                      child: Align(
+                                      child: const Align(
                                         alignment: AlignmentDirectional(0, 0),
                                         child: Icon(
                                           Icons.palette_rounded,
@@ -259,7 +258,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                                       ),
                                     ),
                                     Padding(
-                                      padding: EdgeInsetsDirectional.fromSTEB(
+                                      padding: const EdgeInsetsDirectional.fromSTEB(
                                           0, 8, 0, 4),
                                       child: Text(
                                         'Artesanato',
@@ -274,7 +273,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                                                         .titleSmall
                                                         .fontStyle,
                                               ),
-                                              color: Color(0xFF333333),
+                                              color: const Color(0xFF333333),
                                               fontSize: 14,
                                               letterSpacing: 0.0,
                                               fontWeight: FontWeight.w600,
@@ -303,7 +302,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                               height: 100,
                               decoration: BoxDecoration(
                                 color: Colors.white,
-                                boxShadow: [
+                                boxShadow: const [
                                   BoxShadow(
                                     blurRadius: 8,
                                     color: Color(0x1A000000),
@@ -316,7 +315,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                                 borderRadius: BorderRadius.circular(16),
                               ),
                               child: Padding(
-                                padding: EdgeInsets.all(16),
+                                padding: const EdgeInsets.all(16),
                                 child: Column(
                                   mainAxisSize: MainAxisSize.max,
                                   mainAxisAlignment: MainAxisAlignment.center,
@@ -325,10 +324,10 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                                       width: 48,
                                       height: 48,
                                       decoration: BoxDecoration(
-                                        color: Color(0xFFE3F2FD),
+                                        color: const Color(0xFFE3F2FD),
                                         borderRadius: BorderRadius.circular(24),
                                       ),
-                                      child: Align(
+                                      child: const Align(
                                         alignment: AlignmentDirectional(0, 0),
                                         child: Icon(
                                           Icons.photo_camera_rounded,
@@ -338,7 +337,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                                       ),
                                     ),
                                     Padding(
-                                      padding: EdgeInsetsDirectional.fromSTEB(
+                                      padding: const EdgeInsetsDirectional.fromSTEB(
                                           0, 8, 0, 4),
                                       child: Text(
                                         'Fotografias',
@@ -353,7 +352,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                                                         .titleSmall
                                                         .fontStyle,
                                               ),
-                                              color: Color(0xFF333333),
+                                              color: const Color(0xFF333333),
                                               fontSize: 14,
                                               letterSpacing: 0.0,
                                               fontWeight: FontWeight.w600,
@@ -382,7 +381,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                               height: 100,
                               decoration: BoxDecoration(
                                 color: Colors.white,
-                                boxShadow: [
+                                boxShadow: const [
                                   BoxShadow(
                                     blurRadius: 8,
                                     color: Color(0x1A000000),
@@ -395,7 +394,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                                 borderRadius: BorderRadius.circular(16),
                               ),
                               child: Padding(
-                                padding: EdgeInsets.all(16),
+                                padding: const EdgeInsets.all(16),
                                 child: Column(
                                   mainAxisSize: MainAxisSize.max,
                                   mainAxisAlignment: MainAxisAlignment.center,
@@ -404,10 +403,10 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                                       width: 48,
                                       height: 48,
                                       decoration: BoxDecoration(
-                                        color: Color(0xFFFFF3E0),
+                                        color: const Color(0xFFFFF3E0),
                                         borderRadius: BorderRadius.circular(24),
                                       ),
-                                      child: Align(
+                                      child: const Align(
                                         alignment: AlignmentDirectional(0, 0),
                                         child: Icon(
                                           Icons.auto_stories_rounded,
@@ -417,7 +416,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                                       ),
                                     ),
                                     Padding(
-                                      padding: EdgeInsetsDirectional.fromSTEB(
+                                      padding: const EdgeInsetsDirectional.fromSTEB(
                                           0, 8, 0, 4),
                                       child: Text(
                                         'Saberes Tradicionais',
@@ -432,7 +431,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                                                         .titleSmall
                                                         .fontStyle,
                                               ),
-                                              color: Color(0xFF333333),
+                                              color: const Color(0xFF333333),
                                               fontSize: 14,
                                               letterSpacing: 0.0,
                                               fontWeight: FontWeight.w600,
@@ -461,7 +460,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                               height: 100,
                               decoration: BoxDecoration(
                                 color: Colors.white,
-                                boxShadow: [
+                                boxShadow: const [
                                   BoxShadow(
                                     blurRadius: 8,
                                     color: Color(0x1A000000),
@@ -474,7 +473,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                                 borderRadius: BorderRadius.circular(16),
                               ),
                               child: Padding(
-                                padding: EdgeInsets.all(16),
+                                padding: const EdgeInsets.all(16),
                                 child: Column(
                                   mainAxisSize: MainAxisSize.max,
                                   mainAxisAlignment: MainAxisAlignment.center,
@@ -483,10 +482,10 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                                       width: 48,
                                       height: 48,
                                       decoration: BoxDecoration(
-                                        color: Color(0xFFFCE4EC),
+                                        color: const Color(0xFFFCE4EC),
                                         borderRadius: BorderRadius.circular(24),
                                       ),
-                                      child: Align(
+                                      child: const Align(
                                         alignment: AlignmentDirectional(0, 0),
                                         child: Icon(
                                           Icons.description_rounded,
@@ -496,7 +495,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                                       ),
                                     ),
                                     Padding(
-                                      padding: EdgeInsetsDirectional.fromSTEB(
+                                      padding: const EdgeInsetsDirectional.fromSTEB(
                                           0, 8, 0, 4),
                                       child: Text(
                                         'História \nda Aldeia',
@@ -511,7 +510,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                                                         .titleSmall
                                                         .fontStyle,
                                               ),
-                                              color: Color(0xFF333333),
+                                              color: const Color(0xFF333333),
                                               fontSize: 14,
                                               letterSpacing: 0.0,
                                               fontWeight: FontWeight.w600,
@@ -533,11 +532,11 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                   ),
                 ),
                 Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(0, 100, 0, 0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(0, 100, 0, 0),
                   child: Container(
                     width: double.infinity,
                     height: 80,
-                    decoration: BoxDecoration(
+                    decoration: const BoxDecoration(
                       color: Colors.white,
                       boxShadow: [
                         BoxShadow(
@@ -551,7 +550,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                       ],
                     ),
                     child: Padding(
-                      padding: EdgeInsetsDirectional.fromSTEB(0, 12, 0, 12),
+                      padding: const EdgeInsetsDirectional.fromSTEB(0, 12, 0, 12),
                       child: Row(
                         mainAxisSize: MainAxisSize.max,
                         mainAxisAlignment: MainAxisAlignment.spaceEvenly,
@@ -559,7 +558,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                           Column(
                             mainAxisSize: MainAxisSize.max,
                             children: [
-                              Icon(
+                              const Icon(
                                 Icons.home_rounded,
                                 color: Color(0xFFF38B1C),
                                 size: 28,
@@ -575,7 +574,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                                             .bodySmall
                                             .fontStyle,
                                       ),
-                                      color: Color(0xFFF38B1C),
+                                      color: const Color(0xFFF38B1C),
                                       fontSize: 12,
                                       letterSpacing: 0.0,
                                       fontWeight: FontWeight.w500,
@@ -584,7 +583,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                                           .fontStyle,
                                     ),
                               ),
-                            ].divide(SizedBox(height: 4)),
+                            ].divide(const SizedBox(height: 4)),
                           ),
                           InkWell(
                             splashColor: Colors.transparent,
@@ -597,7 +596,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                             child: Column(
                               mainAxisSize: MainAxisSize.max,
                               children: [
-                                Icon(
+                                const Icon(
                                   Icons.people_rounded,
                                   color: Color(0xFF999999),
                                   size: 28,
@@ -614,7 +613,7 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                                                   .bodySmall
                                                   .fontStyle,
                                         ),
-                                        color: Color(0xFF999999),
+                                        color: const Color(0xFF999999),
                                         fontSize: 12,
                                         letterSpacing: 0.0,
                                         fontWeight: FontWeight.w500,
@@ -623,13 +622,13 @@ class _PrincipalWidgetState extends State<PrincipalWidget> {
                                             .fontStyle,
                                       ),
                                 ),
-                              ].divide(SizedBox(height: 4)),
+                              ].divide(const SizedBox(height: 4)),
                             ),
                           ),
                         ]
-                            .divide(SizedBox(width: 40))
-                            .addToStart(SizedBox(width: 20))
-                            .addToEnd(SizedBox(width: 20)),
+                            .divide(const SizedBox(width: 40))
+                            .addToStart(const SizedBox(width: 20))
+                            .addToEnd(const SizedBox(width: 20)),
                       ),
                     ),
                   ),

@@ -3,17 +3,16 @@ import 'package:go_router/go_router.dart';
 import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
-import 'dart:ui';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
-import 'Principal.dart';
-import 'SaberesArco.dart';
-import 'SaberesDanca.dart';
-import 'SaberesHihi.dart';
-import 'SaberesLagrima.dart';
-import 'SaberesPau.dart';
-import 'SaberesPintura.dart';
+import 'principal.dart';
+import 'saberes_arco.dart';
+import 'saberes_danca.dart';
+import 'saberes_hihi.dart';
+import 'saberes_lagrima.dart';
+import 'saberes_pau.dart';
+import 'saberes_pintura.dart';
 import 'saberes_model.dart';
 export 'saberes_model.dart';
 
@@ -54,17 +53,17 @@ class _SaberesWidgetState extends State<SaberesWidget> {
       },
       child: Scaffold(
         key: scaffoldKey,
-        backgroundColor: Color(0xFFFFF5E8),
+        backgroundColor: const Color(0xFFFFF5E8),
         appBar: AppBar(
-          backgroundColor: Color(0xFFFFF5E8),
+          backgroundColor: const Color(0xFFFFF5E8),
           automaticallyImplyLeading: false,
           leading: Align(
-            alignment: AlignmentDirectional(0, 0),
+            alignment: const AlignmentDirectional(0, 0),
             child: FlutterFlowIconButton(
               borderColor: Colors.transparent,
               borderRadius: 20,
               buttonSize: 40,
-              icon: Icon(
+              icon: const Icon(
                 Icons.arrow_back,
                 color: Color(0xFF8B4513),
                 size: 24,
@@ -82,14 +81,14 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                     fontStyle:
                         FlutterFlowTheme.of(context).headlineMedium.fontStyle,
                   ),
-                  color: Color(0xFF8B4513),
+                  color: const Color(0xFF8B4513),
                   letterSpacing: 0.0,
                   fontWeight: FontWeight.bold,
                   fontStyle:
                       FlutterFlowTheme.of(context).headlineMedium.fontStyle,
                 ),
           ),
-          actions: [],
+          actions: const [],
           centerTitle: false,
           elevation: 0,
         ),
@@ -101,14 +100,14 @@ class _SaberesWidgetState extends State<SaberesWidget> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(16, 0, 16, 0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(16, 0, 16, 0),
                   child: ClipRRect(
                     borderRadius: BorderRadius.circular(16),
                     child: Container(
                       width: double.infinity,
                       height: 200,
                       decoration: BoxDecoration(
-                        color: Color(0xFFB8860B),
+                        color: const Color(0xFFB8860B),
                         image: DecorationImage(
                           fit: BoxFit.cover,
                           image: Image.network(
@@ -127,7 +126,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                               'assets/images/pau-brasil-semente-miriam-prochnow.webp',
                             ).image,
                           ),
-                          gradient: LinearGradient(
+                          gradient: const LinearGradient(
                             colors: [Color(0x40000000), Color(0x80000000)],
                             stops: [0, 1],
                             begin: AlignmentDirectional(0, -1),
@@ -135,7 +134,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                           ),
                         ),
                         child: Padding(
-                          padding: EdgeInsets.all(20),
+                          padding: const EdgeInsets.all(20),
                           child: Column(
                             mainAxisSize: MainAxisSize.max,
                             mainAxisAlignment: MainAxisAlignment.end,
@@ -163,7 +162,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                               ),
                               Padding(
                                 padding:
-                                    EdgeInsetsDirectional.fromSTEB(0, 8, 0, 0),
+                                    const EdgeInsetsDirectional.fromSTEB(0, 8, 0, 0),
                                 child: Text(
                                   'Conhecimentos que fortalecem nossa identidade e ligação com a natureza',
                                   style: FlutterFlowTheme.of(context)
@@ -199,7 +198,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                   ),
                 ),
                 Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(16, 0, 16, 0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(16, 0, 16, 0),
                   child: Row(
                     mainAxisSize: MainAxisSize.max,
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -213,7 +212,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                                     .titleLarge
                                     .fontStyle,
                               ),
-                              color: Color(0xFF8B4513),
+                              color: const Color(0xFF8B4513),
                               letterSpacing: 0.0,
                               fontWeight: FontWeight.w600,
                               fontStyle: FlutterFlowTheme.of(context)
@@ -225,10 +224,10 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                   ),
                 ),
                 Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(16, 0, 16, 0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(16, 0, 16, 0),
                   child: GridView(
                     padding: EdgeInsets.zero,
-                    gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                    gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
                       crossAxisCount: 2,
                       crossAxisSpacing: 16,
                       mainAxisSpacing: 16,
@@ -251,7 +250,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                           height: 0,
                           decoration: BoxDecoration(
                             color: Colors.white,
-                            boxShadow: [
+                            boxShadow: const [
                               BoxShadow(
                                 blurRadius: 8,
                                 color: Color(0x1A000000),
@@ -264,7 +263,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                             borderRadius: BorderRadius.circular(16),
                           ),
                           child: Padding(
-                            padding: EdgeInsets.all(16),
+                            padding: const EdgeInsets.all(16),
                             child: Column(
                               mainAxisSize: MainAxisSize.max,
                               mainAxisAlignment: MainAxisAlignment.spaceEvenly,
@@ -274,10 +273,10 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                                   width: 50,
                                   height: 50,
                                   decoration: BoxDecoration(
-                                    color: Color(0xFFCD853F),
+                                    color: const Color(0xFFCD853F),
                                     borderRadius: BorderRadius.circular(25),
                                   ),
-                                  child: Align(
+                                  child: const Align(
                                     alignment: AlignmentDirectional(0, 0),
                                     child: Icon(
                                       Icons.food_bank,
@@ -302,7 +301,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                                                       .titleMedium
                                                       .fontStyle,
                                             ),
-                                            color: Color(0xFF8B4513),
+                                            color: const Color(0xFF8B4513),
                                             letterSpacing: 0.0,
                                             fontWeight: FontWeight.w600,
                                             fontStyle:
@@ -327,7 +326,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                                                       .bodySmall
                                                       .fontStyle,
                                             ),
-                                            color: Color(0xFF654321),
+                                            color: const Color(0xFF654321),
                                             letterSpacing: 0.0,
                                             fontWeight:
                                                 FlutterFlowTheme.of(context)
@@ -340,7 +339,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                                             lineHeight: 1.3,
                                           ),
                                     ),
-                                  ].divide(SizedBox(height: 8)),
+                                  ].divide(const SizedBox(height: 8)),
                                 ),
                               ],
                             ),
@@ -360,7 +359,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                           height: 50,
                           decoration: BoxDecoration(
                             color: Colors.white,
-                            boxShadow: [
+                            boxShadow: const [
                               BoxShadow(
                                 blurRadius: 8,
                                 color: Color(0x1A000000),
@@ -373,7 +372,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                             borderRadius: BorderRadius.circular(16),
                           ),
                           child: Padding(
-                            padding: EdgeInsets.all(16),
+                            padding: const EdgeInsets.all(16),
                             child: Column(
                               mainAxisSize: MainAxisSize.max,
                               mainAxisAlignment: MainAxisAlignment.spaceEvenly,
@@ -383,10 +382,10 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                                   width: 50,
                                   height: 50,
                                   decoration: BoxDecoration(
-                                    color: Color(0xFFCD853F),
+                                    color: const Color(0xFFCD853F),
                                     borderRadius: BorderRadius.circular(25),
                                   ),
-                                  child: Align(
+                                  child: const Align(
                                     alignment: AlignmentDirectional(0, 0),
                                     child: Icon(
                                       Icons.grass,
@@ -411,7 +410,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                                                       .titleMedium
                                                       .fontStyle,
                                             ),
-                                            color: Color(0xFF8B4513),
+                                            color: const Color(0xFF8B4513),
                                             letterSpacing: 0.0,
                                             fontWeight: FontWeight.w600,
                                             fontStyle:
@@ -436,7 +435,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                                                       .bodySmall
                                                       .fontStyle,
                                             ),
-                                            color: Color(0xFF654321),
+                                            color: const Color(0xFF654321),
                                             letterSpacing: 0.0,
                                             fontWeight:
                                                 FlutterFlowTheme.of(context)
@@ -449,7 +448,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                                             lineHeight: 1.3,
                                           ),
                                     ),
-                                  ].divide(SizedBox(height: 8)),
+                                  ].divide(const SizedBox(height: 8)),
                                 ),
                               ],
                             ),
@@ -469,7 +468,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                           height: 100,
                           decoration: BoxDecoration(
                             color: Colors.white,
-                            boxShadow: [
+                            boxShadow: const [
                               BoxShadow(
                                 blurRadius: 8,
                                 color: Color(0x1A000000),
@@ -482,7 +481,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                             borderRadius: BorderRadius.circular(16),
                           ),
                           child: Padding(
-                            padding: EdgeInsets.all(16),
+                            padding: const EdgeInsets.all(16),
                             child: Column(
                               mainAxisSize: MainAxisSize.max,
                               mainAxisAlignment: MainAxisAlignment.spaceEvenly,
@@ -492,10 +491,10 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                                   width: 50,
                                   height: 50,
                                   decoration: BoxDecoration(
-                                    color: Color(0xFFCD853F),
+                                    color: const Color(0xFFCD853F),
                                     borderRadius: BorderRadius.circular(25),
                                   ),
-                                  child: Align(
+                                  child: const Align(
                                     alignment: AlignmentDirectional(0, 0),
                                     child: Icon(
                                       Icons.format_paint,
@@ -520,7 +519,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                                                       .titleMedium
                                                       .fontStyle,
                                             ),
-                                            color: Color(0xFF8B4513),
+                                            color: const Color(0xFF8B4513),
                                             letterSpacing: 0.0,
                                             fontWeight: FontWeight.w600,
                                             fontStyle:
@@ -545,7 +544,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                                                       .bodySmall
                                                       .fontStyle,
                                             ),
-                                            color: Color(0xFF654321),
+                                            color: const Color(0xFF654321),
                                             letterSpacing: 0.0,
                                             fontWeight:
                                                 FlutterFlowTheme.of(context)
@@ -558,7 +557,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                                             lineHeight: 1.3,
                                           ),
                                     ),
-                                  ].divide(SizedBox(height: 8)),
+                                  ].divide(const SizedBox(height: 8)),
                                 ),
                               ],
                             ),
@@ -578,7 +577,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                           height: 100,
                           decoration: BoxDecoration(
                             color: Colors.white,
-                            boxShadow: [
+                            boxShadow: const [
                               BoxShadow(
                                 blurRadius: 8,
                                 color: Color(0x1A000000),
@@ -591,7 +590,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                             borderRadius: BorderRadius.circular(16),
                           ),
                           child: Padding(
-                            padding: EdgeInsets.all(16),
+                            padding: const EdgeInsets.all(16),
                             child: Column(
                               mainAxisSize: MainAxisSize.max,
                               mainAxisAlignment: MainAxisAlignment.spaceEvenly,
@@ -601,10 +600,10 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                                   width: 50,
                                   height: 50,
                                   decoration: BoxDecoration(
-                                    color: Color(0xFFCD853F),
+                                    color: const Color(0xFFCD853F),
                                     borderRadius: BorderRadius.circular(25),
                                   ),
-                                  child: Align(
+                                  child: const Align(
                                     alignment: AlignmentDirectional(0, 0),
                                     child: Icon(
                                       Icons.grass,
@@ -629,7 +628,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                                                       .titleMedium
                                                       .fontStyle,
                                             ),
-                                            color: Color(0xFF8B4513),
+                                            color: const Color(0xFF8B4513),
                                             letterSpacing: 0.0,
                                             fontWeight: FontWeight.w600,
                                             fontStyle:
@@ -654,7 +653,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                                                       .bodySmall
                                                       .fontStyle,
                                             ),
-                                            color: Color(0xFF654321),
+                                            color: const Color(0xFF654321),
                                             letterSpacing: 0.0,
                                             fontWeight:
                                                 FlutterFlowTheme.of(context)
@@ -667,7 +666,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                                             lineHeight: 1.3,
                                           ),
                                     ),
-                                  ].divide(SizedBox(height: 8)),
+                                  ].divide(const SizedBox(height: 8)),
                                 ),
                               ],
                             ),
@@ -687,7 +686,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                           height: 100,
                           decoration: BoxDecoration(
                             color: Colors.white,
-                            boxShadow: [
+                            boxShadow: const [
                               BoxShadow(
                                 blurRadius: 8,
                                 color: Color(0x1A000000),
@@ -700,7 +699,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                             borderRadius: BorderRadius.circular(16),
                           ),
                           child: Padding(
-                            padding: EdgeInsets.all(16),
+                            padding: const EdgeInsets.all(16),
                             child: Column(
                               mainAxisSize: MainAxisSize.max,
                               mainAxisAlignment: MainAxisAlignment.spaceEvenly,
@@ -710,10 +709,10 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                                   width: 50,
                                   height: 50,
                                   decoration: BoxDecoration(
-                                    color: Color(0xFFCD853F),
+                                    color: const Color(0xFFCD853F),
                                     borderRadius: BorderRadius.circular(25),
                                   ),
-                                  child: Align(
+                                  child: const Align(
                                     alignment: AlignmentDirectional(0, 0),
                                     child: Icon(
                                       Icons.library_music,
@@ -738,7 +737,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                                                       .titleMedium
                                                       .fontStyle,
                                             ),
-                                            color: Color(0xFF8B4513),
+                                            color: const Color(0xFF8B4513),
                                             letterSpacing: 0.0,
                                             fontWeight: FontWeight.w600,
                                             fontStyle:
@@ -763,7 +762,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                                                       .bodySmall
                                                       .fontStyle,
                                             ),
-                                            color: Color(0xFF654321),
+                                            color: const Color(0xFF654321),
                                             letterSpacing: 0.0,
                                             fontWeight:
                                                 FlutterFlowTheme.of(context)
@@ -776,7 +775,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                                             lineHeight: 1.3,
                                           ),
                                     ),
-                                  ].divide(SizedBox(height: 8)),
+                                  ].divide(const SizedBox(height: 8)),
                                 ),
                               ],
                             ),
@@ -796,7 +795,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                           height: 100,
                           decoration: BoxDecoration(
                             color: Colors.white,
-                            boxShadow: [
+                            boxShadow: const [
                               BoxShadow(
                                 blurRadius: 8,
                                 color: Color(0x1A000000),
@@ -809,7 +808,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                             borderRadius: BorderRadius.circular(16),
                           ),
                           child: Padding(
-                            padding: EdgeInsets.all(16),
+                            padding: const EdgeInsets.all(16),
                             child: Column(
                               mainAxisSize: MainAxisSize.max,
                               mainAxisAlignment: MainAxisAlignment.spaceEvenly,
@@ -819,10 +818,10 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                                   width: 50,
                                   height: 50,
                                   decoration: BoxDecoration(
-                                    color: Color(0xFFCD853F),
+                                    color: const Color(0xFFCD853F),
                                     borderRadius: BorderRadius.circular(25),
                                   ),
-                                  child: Align(
+                                  child: const Align(
                                     alignment: AlignmentDirectional(0, 0),
                                     child: Icon(
                                       Icons.nat_rounded,
@@ -847,7 +846,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                                                       .titleMedium
                                                       .fontStyle,
                                             ),
-                                            color: Color(0xFF8B4513),
+                                            color: const Color(0xFF8B4513),
                                             letterSpacing: 0.0,
                                             fontWeight: FontWeight.w600,
                                             fontStyle:
@@ -872,7 +871,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                                                       .bodySmall
                                                       .fontStyle,
                                             ),
-                                            color: Color(0xFF654321),
+                                            color: const Color(0xFF654321),
                                             letterSpacing: 0.0,
                                             fontWeight:
                                                 FlutterFlowTheme.of(context)
@@ -885,7 +884,7 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                                             lineHeight: 1.3,
                                           ),
                                     ),
-                                  ].divide(SizedBox(height: 8)),
+                                  ].divide(const SizedBox(height: 8)),
                                 ),
                               ],
                             ),
@@ -896,12 +895,12 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                   ),
                 ),
                 Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(16, 0, 16, 0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(16, 0, 16, 0),
                   child: Container(
                     width: double.infinity,
                     decoration: BoxDecoration(
                       color: Colors.white,
-                      boxShadow: [
+                      boxShadow: const [
                         BoxShadow(
                           blurRadius: 8,
                           color: Color(0x1A000000),
@@ -916,9 +915,9 @@ class _SaberesWidgetState extends State<SaberesWidget> {
                   ),
                 ),
               ]
-                  .divide(SizedBox(height: 24))
-                  .addToStart(SizedBox(height: 16))
-                  .addToEnd(SizedBox(height: 32)),
+                  .divide(const SizedBox(height: 24))
+                  .addToStart(const SizedBox(height: 16))
+                  .addToEnd(const SizedBox(height: 32)),
             ),
           ),
         ),

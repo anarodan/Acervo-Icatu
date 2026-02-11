@@ -1,5 +1,5 @@
 import '/flutter_flow/flutter_flow_util.dart';
-import 'SaberesLagrima.dart' show SaberesLagrimaWidget;
+import 'saberes_lagrima.dart' show SaberesLagrimaWidget;
 import 'package:flutter/material.dart';
 
 class SaberesLagrimaModel extends FlutterFlowModel<SaberesLagrimaWidget> {

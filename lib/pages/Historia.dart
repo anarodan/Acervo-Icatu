@@ -3,17 +3,16 @@ import 'package:go_router/go_router.dart';
 import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
-import 'dart:ui';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
-import 'HistoriaChegada.dart';
-import 'HistoriaEscola.dart';
-import 'HistoriaParaguai.dart';
-import 'HistoriaResistencia.dart';
-import 'HistoriaRevolucao.dart';
-import 'HistoriaTransferencia.dart';
-import 'Principal.dart';
+import 'historia_chegada.dart';
+import 'historia_escola.dart';
+import 'historia_paraguai.dart';
+import 'historia_resistencia.dart';
+import 'historia_revolucao.dart';
+import 'historia_transferencia.dart';
+import 'principal.dart';
 import 'historia_model.dart';
 export 'historia_model.dart';
 
@@ -54,15 +53,15 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
       },
       child: Scaffold(
         key: scaffoldKey,
-        backgroundColor: Color(0xFFFFF5E8),
+        backgroundColor: const Color(0xFFFFF5E8),
         appBar: AppBar(
-          backgroundColor: Color(0xFFFFF5E8),
+          backgroundColor: const Color(0xFFFFF5E8),
           automaticallyImplyLeading: false,
           leading: FlutterFlowIconButton(
             borderColor: Colors.transparent,
             borderRadius: 20,
             buttonSize: 40,
-            icon: Icon(
+            icon: const Icon(
               Icons.arrow_back_rounded,
               color: Color(0xFF8B4513),
               size: 24,
@@ -79,7 +78,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                     fontStyle:
                         FlutterFlowTheme.of(context).headlineMedium.fontStyle,
                   ),
-                  color: Color(0xFF654321),
+                  color: const Color(0xFF654321),
                   fontSize: 24,
                   letterSpacing: 0.0,
                   fontWeight: FontWeight.bold,
@@ -87,7 +86,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                       FlutterFlowTheme.of(context).headlineMedium.fontStyle,
                 ),
           ),
-          actions: [],
+          actions: const [],
           centerTitle: false,
           elevation: 0,
         ),
@@ -98,19 +97,19 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
               mainAxisSize: MainAxisSize.max,
               children: [
                 Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(16, 0, 16, 0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(16, 0, 16, 0),
                   child: Container(
                     width: double.infinity,
                     height: 200,
                     decoration: BoxDecoration(
-                      color: Color(0xFFF8F4F0),
+                      color: const Color(0xFFF8F4F0),
                       image: DecorationImage(
                         fit: BoxFit.cover,
                         image: Image.network(
                           'https://images.unsplash.com/photo-1546962390-a1f69406aa33?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0NTYyMDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NjIzMDQ0NDB8&ixlib=rb-4.1.0&q=80&w=1080',
                         ).image,
                       ),
-                      boxShadow: [
+                      boxShadow: const [
                         BoxShadow(
                           blurRadius: 8,
                           color: Color(0x33000000),
@@ -126,11 +125,11 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                       width: double.infinity,
                       height: double.infinity,
                       decoration: BoxDecoration(
-                        color: Color(0x66000000),
+                        color: const Color(0x66000000),
                         borderRadius: BorderRadius.circular(16),
                       ),
                       child: Padding(
-                        padding: EdgeInsets.all(20),
+                        padding: const EdgeInsets.all(20),
                         child: Column(
                           mainAxisSize: MainAxisSize.max,
                           mainAxisAlignment: MainAxisAlignment.center,
@@ -158,7 +157,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                             ),
                             Padding(
                               padding:
-                                  EdgeInsetsDirectional.fromSTEB(0, 8, 0, 0),
+                                  const EdgeInsetsDirectional.fromSTEB(0, 8, 0, 0),
                               child: Text(
                                 'Um povo, duas culturas, uma só história',
                                 style: FlutterFlowTheme.of(context)
@@ -191,7 +190,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                   ),
                 ),
                 Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(16, 0, 16, 0),
+                  padding: const EdgeInsetsDirectional.fromSTEB(16, 0, 16, 0),
                   child: Column(
                     mainAxisSize: MainAxisSize.max,
                     children: [
@@ -201,13 +200,13 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                         hoverColor: Colors.transparent,
                         highlightColor: Colors.transparent,
                         onTap: () async {
-                          context.pushNamed(HistoriaParaguai1Widget.routeName);
+                          context.pushNamed(HistoriaParaguaiWidget.routeName);
                         },
                         child: Container(
                           width: double.infinity,
                           decoration: BoxDecoration(
                             color: Colors.white,
-                            boxShadow: [
+                            boxShadow: const [
                               BoxShadow(
                                 blurRadius: 6,
                                 color: Color(0x22000000),
@@ -220,7 +219,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                             borderRadius: BorderRadius.circular(12),
                           ),
                           child: Padding(
-                            padding: EdgeInsets.all(16),
+                            padding: const EdgeInsets.all(16),
                             child: Row(
                               mainAxisSize: MainAxisSize.max,
                               children: [
@@ -228,10 +227,10 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                   width: 60,
                                   height: 60,
                                   decoration: BoxDecoration(
-                                    color: Color(0xFFF5DEB3),
+                                    color: const Color(0xFFF5DEB3),
                                     borderRadius: BorderRadius.circular(12),
                                   ),
-                                  child: Align(
+                                  child: const Align(
                                     alignment: AlignmentDirectional(0, 0),
                                     child: Icon(
                                       Icons.description,
@@ -258,7 +257,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                                         .titleMedium
                                                         .fontStyle,
                                               ),
-                                              color: Color(0xFF654321),
+                                              color: const Color(0xFF654321),
                                               letterSpacing: 0.0,
                                               fontWeight: FontWeight.w600,
                                               fontStyle:
@@ -285,7 +284,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                                             .bodySmall
                                                             .fontStyle,
                                                   ),
-                                                  color: Color(0xFFCD853F),
+                                                  color: const Color(0xFFCD853F),
                                                   letterSpacing: 0.0,
                                                   fontWeight: FontWeight.w500,
                                                   fontStyle:
@@ -295,7 +294,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                                           .fontStyle,
                                                 ),
                                           ),
-                                          Icon(
+                                          const Icon(
                                             Icons.arrow_forward_ios,
                                             color: Color(0xFF8B4513),
                                             size: 20,
@@ -305,7 +304,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                     ],
                                   ),
                                 ),
-                              ].divide(SizedBox(width: 16)),
+                              ].divide(const SizedBox(width: 16)),
                             ),
                           ),
                         ),
@@ -317,13 +316,13 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                         highlightColor: Colors.transparent,
                         onTap: () async {
                           context
-                              .pushNamed(HistoriaResistencia1Widget.routeName);
+                              .pushNamed(HistoriaResistenciaWidget.routeName);
                         },
                         child: Container(
                           width: double.infinity,
                           decoration: BoxDecoration(
                             color: Colors.white,
-                            boxShadow: [
+                            boxShadow: const [
                               BoxShadow(
                                 blurRadius: 6,
                                 color: Color(0x22000000),
@@ -336,7 +335,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                             borderRadius: BorderRadius.circular(12),
                           ),
                           child: Padding(
-                            padding: EdgeInsets.all(16),
+                            padding: const EdgeInsets.all(16),
                             child: Row(
                               mainAxisSize: MainAxisSize.max,
                               children: [
@@ -344,10 +343,10 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                   width: 60,
                                   height: 60,
                                   decoration: BoxDecoration(
-                                    color: Color(0xFFF5DEB3),
+                                    color: const Color(0xFFF5DEB3),
                                     borderRadius: BorderRadius.circular(12),
                                   ),
-                                  child: Align(
+                                  child: const Align(
                                     alignment: AlignmentDirectional(0, 0),
                                     child: Icon(
                                       Icons.folder_open,
@@ -369,7 +368,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                         highlightColor: Colors.transparent,
                                         onTap: () async {
                                           context.pushNamed(
-                                              HistoriaResistencia1Widget
+                                              HistoriaResistenciaWidget
                                                   .routeName);
                                         },
                                         child: Text(
@@ -385,7 +384,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                                           .titleMedium
                                                           .fontStyle,
                                                 ),
-                                                color: Color(0xFF654321),
+                                                color: const Color(0xFF654321),
                                                 letterSpacing: 0.0,
                                                 fontWeight: FontWeight.w600,
                                                 fontStyle:
@@ -413,7 +412,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                                             .bodySmall
                                                             .fontStyle,
                                                   ),
-                                                  color: Color(0xFFCD853F),
+                                                  color: const Color(0xFFCD853F),
                                                   letterSpacing: 0.0,
                                                   fontWeight: FontWeight.w500,
                                                   fontStyle:
@@ -423,7 +422,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                                           .fontStyle,
                                                 ),
                                           ),
-                                          Icon(
+                                          const Icon(
                                             Icons.arrow_forward_ios,
                                             color: Color(0xFF8B4513),
                                             size: 20,
@@ -433,7 +432,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                     ],
                                   ),
                                 ),
-                              ].divide(SizedBox(width: 16)),
+                              ].divide(const SizedBox(width: 16)),
                             ),
                           ),
                         ),
@@ -445,13 +444,13 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                         highlightColor: Colors.transparent,
                         onTap: () async {
                           context.pushNamed(
-                              HistoriaTransferencia1Widget.routeName);
+                              HistoriaTransferenciaWidget.routeName);
                         },
                         child: Container(
                           width: double.infinity,
                           decoration: BoxDecoration(
                             color: Colors.white,
-                            boxShadow: [
+                            boxShadow: const [
                               BoxShadow(
                                 blurRadius: 6,
                                 color: Color(0x22000000),
@@ -464,7 +463,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                             borderRadius: BorderRadius.circular(12),
                           ),
                           child: Padding(
-                            padding: EdgeInsets.all(16),
+                            padding: const EdgeInsets.all(16),
                             child: Row(
                               mainAxisSize: MainAxisSize.max,
                               children: [
@@ -472,10 +471,10 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                   width: 60,
                                   height: 60,
                                   decoration: BoxDecoration(
-                                    color: Color(0xFFF5DEB3),
+                                    color: const Color(0xFFF5DEB3),
                                     borderRadius: BorderRadius.circular(12),
                                   ),
-                                  child: Align(
+                                  child: const Align(
                                     alignment: AlignmentDirectional(0, 0),
                                     child: Icon(
                                       Icons.history_edu,
@@ -502,7 +501,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                                         .titleMedium
                                                         .fontStyle,
                                               ),
-                                              color: Color(0xFF654321),
+                                              color: const Color(0xFF654321),
                                               letterSpacing: 0.0,
                                               fontWeight: FontWeight.w600,
                                               fontStyle:
@@ -529,7 +528,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                                             .bodySmall
                                                             .fontStyle,
                                                   ),
-                                                  color: Color(0xFFCD853F),
+                                                  color: const Color(0xFFCD853F),
                                                   letterSpacing: 0.0,
                                                   fontWeight: FontWeight.w500,
                                                   fontStyle:
@@ -539,7 +538,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                                           .fontStyle,
                                                 ),
                                           ),
-                                          Icon(
+                                          const Icon(
                                             Icons.arrow_forward_ios,
                                             color: Color(0xFF8B4513),
                                             size: 20,
@@ -549,7 +548,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                     ],
                                   ),
                                 ),
-                              ].divide(SizedBox(width: 16)),
+                              ].divide(const SizedBox(width: 16)),
                             ),
                           ),
                         ),
@@ -560,13 +559,13 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                         hoverColor: Colors.transparent,
                         highlightColor: Colors.transparent,
                         onTap: () async {
-                          context.pushNamed(HistoriaChegada1Widget.routeName);
+                          context.pushNamed(HistoriaChegadaWidget.routeName);
                         },
                         child: Container(
                           width: double.infinity,
                           decoration: BoxDecoration(
                             color: Colors.white,
-                            boxShadow: [
+                            boxShadow: const [
                               BoxShadow(
                                 blurRadius: 6,
                                 color: Color(0x22000000),
@@ -579,7 +578,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                             borderRadius: BorderRadius.circular(12),
                           ),
                           child: Padding(
-                            padding: EdgeInsets.all(16),
+                            padding: const EdgeInsets.all(16),
                             child: Row(
                               mainAxisSize: MainAxisSize.max,
                               children: [
@@ -587,10 +586,10 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                   width: 60,
                                   height: 60,
                                   decoration: BoxDecoration(
-                                    color: Color(0xFFF5DEB3),
+                                    color: const Color(0xFFF5DEB3),
                                     borderRadius: BorderRadius.circular(12),
                                   ),
-                                  child: Align(
+                                  child: const Align(
                                     alignment: AlignmentDirectional(0, 0),
                                     child: Icon(
                                       Icons.search,
@@ -617,7 +616,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                                         .titleMedium
                                                         .fontStyle,
                                               ),
-                                              color: Color(0xFF654321),
+                                              color: const Color(0xFF654321),
                                               letterSpacing: 0.0,
                                               fontWeight: FontWeight.w600,
                                               fontStyle:
@@ -644,7 +643,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                                             .bodySmall
                                                             .fontStyle,
                                                   ),
-                                                  color: Color(0xFFCD853F),
+                                                  color: const Color(0xFFCD853F),
                                                   letterSpacing: 0.0,
                                                   fontWeight: FontWeight.w500,
                                                   fontStyle:
@@ -654,7 +653,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                                           .fontStyle,
                                                 ),
                                           ),
-                                          Icon(
+                                          const Icon(
                                             Icons.arrow_forward_ios,
                                             color: Color(0xFF8B4513),
                                             size: 20,
@@ -664,7 +663,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                     ],
                                   ),
                                 ),
-                              ].divide(SizedBox(width: 16)),
+                              ].divide(const SizedBox(width: 16)),
                             ),
                           ),
                         ),
@@ -675,13 +674,13 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                         hoverColor: Colors.transparent,
                         highlightColor: Colors.transparent,
                         onTap: () async {
-                          context.pushNamed(HistoriaRevolucao1Widget.routeName);
+                          context.pushNamed(HistoriaRevolucaoWidget.routeName);
                         },
                         child: Container(
                           width: double.infinity,
                           decoration: BoxDecoration(
                             color: Colors.white,
-                            boxShadow: [
+                            boxShadow: const [
                               BoxShadow(
                                 blurRadius: 6,
                                 color: Color(0x22000000),
@@ -694,7 +693,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                             borderRadius: BorderRadius.circular(12),
                           ),
                           child: Padding(
-                            padding: EdgeInsets.all(16),
+                            padding: const EdgeInsets.all(16),
                             child: Row(
                               mainAxisSize: MainAxisSize.max,
                               children: [
@@ -702,10 +701,10 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                   width: 60,
                                   height: 60,
                                   decoration: BoxDecoration(
-                                    color: Color(0xFFF5DEB3),
+                                    color: const Color(0xFFF5DEB3),
                                     borderRadius: BorderRadius.circular(12),
                                   ),
-                                  child: Align(
+                                  child: const Align(
                                     alignment: AlignmentDirectional(0, 0),
                                     child: Icon(
                                       Icons.description,
@@ -732,7 +731,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                                         .titleMedium
                                                         .fontStyle,
                                               ),
-                                              color: Color(0xFF654321),
+                                              color: const Color(0xFF654321),
                                               letterSpacing: 0.0,
                                               fontWeight: FontWeight.w600,
                                               fontStyle:
@@ -759,7 +758,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                                             .bodySmall
                                                             .fontStyle,
                                                   ),
-                                                  color: Color(0xFFCD853F),
+                                                  color: const Color(0xFFCD853F),
                                                   letterSpacing: 0.0,
                                                   fontWeight: FontWeight.w500,
                                                   fontStyle:
@@ -769,7 +768,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                                           .fontStyle,
                                                 ),
                                           ),
-                                          Icon(
+                                          const Icon(
                                             Icons.arrow_forward_ios,
                                             color: Color(0xFF8B4513),
                                             size: 20,
@@ -779,7 +778,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                     ],
                                   ),
                                 ),
-                              ].divide(SizedBox(width: 16)),
+                              ].divide(const SizedBox(width: 16)),
                             ),
                           ),
                         ),
@@ -790,13 +789,13 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                         hoverColor: Colors.transparent,
                         highlightColor: Colors.transparent,
                         onTap: () async {
-                          context.pushNamed(HistoriaEscola1Widget.routeName);
+                          context.pushNamed(HistoriaEscolaWidget.routeName);
                         },
                         child: Container(
                           width: double.infinity,
                           decoration: BoxDecoration(
                             color: Colors.white,
-                            boxShadow: [
+                            boxShadow: const [
                               BoxShadow(
                                 blurRadius: 6,
                                 color: Color(0x22000000),
@@ -809,7 +808,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                             borderRadius: BorderRadius.circular(12),
                           ),
                           child: Padding(
-                            padding: EdgeInsets.all(16),
+                            padding: const EdgeInsets.all(16),
                             child: Row(
                               mainAxisSize: MainAxisSize.max,
                               children: [
@@ -817,10 +816,10 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                   width: 60,
                                   height: 60,
                                   decoration: BoxDecoration(
-                                    color: Color(0xFFF5DEB3),
+                                    color: const Color(0xFFF5DEB3),
                                     borderRadius: BorderRadius.circular(12),
                                   ),
-                                  child: Align(
+                                  child: const Align(
                                     alignment: AlignmentDirectional(0, 0),
                                     child: Icon(
                                       Icons.folder_open,
@@ -847,7 +846,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                                         .titleMedium
                                                         .fontStyle,
                                               ),
-                                              color: Color(0xFF654321),
+                                              color: const Color(0xFF654321),
                                               letterSpacing: 0.0,
                                               fontWeight: FontWeight.w600,
                                               fontStyle:
@@ -874,7 +873,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                                             .bodySmall
                                                             .fontStyle,
                                                   ),
-                                                  color: Color(0xFFCD853F),
+                                                  color: const Color(0xFFCD853F),
                                                   letterSpacing: 0.0,
                                                   fontWeight: FontWeight.w500,
                                                   fontStyle:
@@ -884,7 +883,7 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                                           .fontStyle,
                                                 ),
                                           ),
-                                          Icon(
+                                          const Icon(
                                             Icons.arrow_forward_ios,
                                             color: Color(0xFF8B4513),
                                             size: 20,
@@ -894,18 +893,18 @@ class _HistoriaWidgetState extends State<HistoriaWidget> {
                                     ],
                                   ),
                                 ),
-                              ].divide(SizedBox(width: 16)),
+                              ].divide(const SizedBox(width: 16)),
                             ),
                           ),
                         ),
                       ),
-                    ].divide(SizedBox(height: 12)),
+                    ].divide(const SizedBox(height: 12)),
                   ),
                 ),
               ]
-                  .divide(SizedBox(height: 16))
-                  .addToStart(SizedBox(height: 8))
-                  .addToEnd(SizedBox(height: 24)),
+                  .divide(const SizedBox(height: 16))
+                  .addToStart(const SizedBox(height: 8))
+                  .addToEnd(const SizedBox(height: 24)),
             ),
           ),
         ),

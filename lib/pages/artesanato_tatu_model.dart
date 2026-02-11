@@ -1,5 +1,5 @@
 import '/flutter_flow/flutter_flow_util.dart';
-import 'ArtesanatoTatu.dart' show ArtesanatoTatuWidget;
+import 'artesanato_tatu.dart' show ArtesanatoTatuWidget;
 import 'package:flutter/material.dart';
 
 class ArtesanatoTatuModel extends FlutterFlowModel<ArtesanatoTatuWidget> {

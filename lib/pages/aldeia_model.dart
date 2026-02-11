@@ -1,5 +1,5 @@
 import '/flutter_flow/flutter_flow_util.dart';
-import 'Aldeia.dart' show AldeiaWidget;
+import 'aldeia.dart' show AldeiaWidget;
 import 'package:expandable/expandable.dart';
 import 'package:flutter/material.dart';
 

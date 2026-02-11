@@ -1,5 +1,5 @@
 import '/flutter_flow/flutter_flow_util.dart';
-import 'SaberesDanca.dart' show SaberesDancaWidget;
+import 'saberes_danca.dart' show SaberesDancaWidget;
 import 'package:flutter/material.dart';
 
 class SaberesDancaModel extends FlutterFlowModel<SaberesDancaWidget> {

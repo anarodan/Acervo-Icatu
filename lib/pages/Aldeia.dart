@@ -1,8 +1,6 @@
 import 'package:go_router/go_router.dart';
-
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
-import 'dart:ui';
 import 'package:expandable/expandable.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
@@ -51,7 +49,7 @@ class _AldeiaWidgetState extends State<AldeiaWidget> {
       },
       child: Scaffold(
         key: scaffoldKey,
-        backgroundColor: Color(0xFFFFF5E8),
+        backgroundColor: const Color(0xFFFFF5E8),
         body: SafeArea(
           top: true,
           child: Column(
@@ -64,7 +62,7 @@ class _AldeiaWidgetState extends State<AldeiaWidget> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Padding(
-                        padding: EdgeInsetsDirectional.fromSTEB(16, 0, 16, 0),
+                        padding: const EdgeInsetsDirectional.fromSTEB(16, 0, 16, 0),
                         child: Column(
                           mainAxisSize: MainAxisSize.max,
                           crossAxisAlignment: CrossAxisAlignment.start,
@@ -72,7 +70,7 @@ class _AldeiaWidgetState extends State<AldeiaWidget> {
                             Container(
                               width: 382.2,
                               height: 120,
-                              decoration: BoxDecoration(
+                              decoration: const BoxDecoration(
                                 color: Color(0xFF552F04),
                                 borderRadius: BorderRadius.only(
                                   bottomLeft: Radius.circular(20),
@@ -93,7 +91,7 @@ class _AldeiaWidgetState extends State<AldeiaWidget> {
                             ),
                             Padding(
                               padding:
-                                  EdgeInsetsDirectional.fromSTEB(0, 12, 0, 0),
+                                  const EdgeInsetsDirectional.fromSTEB(0, 12, 0, 0),
                               child: Text(
                                 'Aldeia Icatu',
                                 style: FlutterFlowTheme.of(context)
@@ -119,13 +117,13 @@ class _AldeiaWidgetState extends State<AldeiaWidget> {
                             ),
                             Padding(
                               padding:
-                                  EdgeInsetsDirectional.fromSTEB(0, 16, 0, 0),
+                                  const EdgeInsetsDirectional.fromSTEB(0, 16, 0, 0),
                               child: Container(
                                 width: double.infinity,
                                 height: 230,
                                 decoration: BoxDecoration(
                                   color: FlutterFlowTheme.of(context).alternate,
-                                  boxShadow: [
+                                  boxShadow: const [
                                     BoxShadow(
                                       blurRadius: 12,
                                       color: Color(0x33000000),
@@ -138,7 +136,7 @@ class _AldeiaWidgetState extends State<AldeiaWidget> {
                                   borderRadius: BorderRadius.circular(12),
                                 ),
                                 child: Padding(
-                                  padding: EdgeInsets.all(2),
+                                  padding: const EdgeInsets.all(2),
                                   child: ClipRRect(
                                     borderRadius: BorderRadius.circular(10),
                                     child: Image.asset(
@@ -155,16 +153,16 @@ class _AldeiaWidgetState extends State<AldeiaWidget> {
                         ),
                       ),
                       Padding(
-                        padding: EdgeInsetsDirectional.fromSTEB(16, 0, 16, 0),
+                        padding: const EdgeInsetsDirectional.fromSTEB(16, 0, 16, 0),
                         child: Container(
                           width: double.infinity,
-                          color: Color(0xFFFFF5E8),
+                          color: const Color(0xFFFFF5E8),
                           child: ExpandableNotifier(
                             controller: _model.expandableExpandableController,
                             child: ExpandablePanel(
                               header: Padding(
                                 padding:
-                                    EdgeInsetsDirectional.fromSTEB(0, 12, 0, 0),
+                                    const EdgeInsetsDirectional.fromSTEB(0, 12, 0, 0),
                                 child: Text(
                                   'Sobre a Aldeia',
                                   style: FlutterFlowTheme.of(context)
@@ -193,7 +191,7 @@ class _AldeiaWidgetState extends State<AldeiaWidget> {
                               ),
                               collapsed: Padding(
                                 padding:
-                                    EdgeInsetsDirectional.fromSTEB(0, 12, 0, 0),
+                                    const EdgeInsetsDirectional.fromSTEB(0, 12, 0, 0),
                                 child: Text(
                                   'A Aldeia Icatu, localizada no município de Braúna (SP), é um espaço marcado pela convivência entre dois povos: Kaingang e Terena, que ao longo do século XX construíram uma relação de parceria, parentesco e resistência. Icatu é reconhecida hoje como uma aldeia pequena, mas bem estruturada, com moradias organizadas, áreas de convivência comunitária, escola, posto de saúde e espaços culturais, o que a torna uma das aldeias com melhor infraestrutura da região.',
                                   style: FlutterFlowTheme.of(context)
@@ -223,7 +221,7 @@ class _AldeiaWidgetState extends State<AldeiaWidget> {
                                 mainAxisSize: MainAxisSize.max,
                                 children: [
                                   Padding(
-                                    padding: EdgeInsetsDirectional.fromSTEB(
+                                    padding: const EdgeInsetsDirectional.fromSTEB(
                                         0, 8, 0, 12),
                                     child: Text(
                                       'By protecting and preserving our oceans, we can effectively reduce global warming as healthy oceans absorb a significant amount of atmospheric carbon dioxide. Implementing measures to prevent overfishing, reducing plastic pollution, and conserving marine habitats will contribute to a balanced ocean ecosystem, ultimately mitigating global warming.',
@@ -254,7 +252,7 @@ class _AldeiaWidgetState extends State<AldeiaWidget> {
                                   ),
                                 ],
                               ),
-                              theme: ExpandableThemeData(
+                              theme: const ExpandableThemeData(
                                 tapHeaderToExpand: true,
                                 tapBodyToExpand: true,
                                 tapBodyToCollapse: true,
@@ -267,7 +265,7 @@ class _AldeiaWidgetState extends State<AldeiaWidget> {
                         ),
                       ),
                       Padding(
-                        padding: EdgeInsetsDirectional.fromSTEB(16, 8, 0, 0),
+                        padding: const EdgeInsetsDirectional.fromSTEB(16, 8, 0, 0),
                         child: Text(
                           'Cacique Ronaldo Kankri',
                           style: FlutterFlowTheme.of(context)
@@ -292,7 +290,7 @@ class _AldeiaWidgetState extends State<AldeiaWidget> {
                         ),
                       ),
                       Padding(
-                        padding: EdgeInsets.all(16),
+                        padding: const EdgeInsets.all(16),
                         child: Container(
                           width: 364.3,
                           height: 622.9,
@@ -312,7 +310,7 @@ class _AldeiaWidgetState extends State<AldeiaWidget> {
                         ),
                       ),
                       Padding(
-                        padding: EdgeInsetsDirectional.fromSTEB(16, 8, 16, 44),
+                        padding: const EdgeInsetsDirectional.fromSTEB(16, 8, 16, 44),
                         child: Text(
                           'Meu nome é cacique Ronaldo Kankri. Sou da etnia Kaingang e moro na aldeia Icatu, municipio de Braúna, São Paulo. Ser Kaingang, para mim, é uma honra e também um orgulho de ser indígena. Na minha aldeia tem duas etnias: Kaingang e Terena. Temos trilhas na aldeia, muitos artesanatos, danças das duas etnias e também temos um pajé da etnia Terena. Forte abraço a todos.',
                           style:
@@ -336,7 +334,7 @@ class _AldeiaWidgetState extends State<AldeiaWidget> {
                         ),
                       ),
                       Padding(
-                        padding: EdgeInsetsDirectional.fromSTEB(16, 8, 0, 0),
+                        padding: const EdgeInsetsDirectional.fromSTEB(16, 8, 0, 0),
                         child: Text(
                           'Fontes Utilizadas',
                           style: FlutterFlowTheme.of(context)
@@ -361,7 +359,7 @@ class _AldeiaWidgetState extends State<AldeiaWidget> {
                         ),
                       ),
                       Padding(
-                        padding: EdgeInsetsDirectional.fromSTEB(16, 8, 16, 44),
+                        padding: const EdgeInsetsDirectional.fromSTEB(16, 8, 16, 44),
                         child: Text(
                           'Instagram: @aldeia_icatu\n\nDissertação de Mestrado: Aldeia Icatu: Da Pacificação Kaingang à Chegada Dos Terena. \nAutor: Renato Felix Lanza\n\nhttps://terrasindigenas.org.br/pt-br/terras-indigenas/3684',
                           style:
@@ -385,11 +383,11 @@ class _AldeiaWidgetState extends State<AldeiaWidget> {
                         ),
                       ),
                       Padding(
-                        padding: EdgeInsetsDirectional.fromSTEB(0, 100, 0, 0),
+                        padding: const EdgeInsetsDirectional.fromSTEB(0, 100, 0, 0),
                         child: Container(
                           width: double.infinity,
                           height: 80,
-                          decoration: BoxDecoration(
+                          decoration: const BoxDecoration(
                             color: Colors.white,
                             boxShadow: [
                               BoxShadow(
@@ -404,7 +402,7 @@ class _AldeiaWidgetState extends State<AldeiaWidget> {
                           ),
                           child: Padding(
                             padding:
-                                EdgeInsetsDirectional.fromSTEB(0, 12, 0, 12),
+                                const EdgeInsetsDirectional.fromSTEB(0, 12, 0, 12),
                             child: Row(
                               mainAxisSize: MainAxisSize.max,
                               mainAxisAlignment: MainAxisAlignment.spaceEvenly,
@@ -421,7 +419,7 @@ class _AldeiaWidgetState extends State<AldeiaWidget> {
                                   child: Column(
                                     mainAxisSize: MainAxisSize.max,
                                     children: [
-                                      Icon(
+                                      const Icon(
                                         Icons.home_rounded,
                                         color: Color(0xFF999999),
                                         size: 28,
@@ -438,7 +436,7 @@ class _AldeiaWidgetState extends State<AldeiaWidget> {
                                                         .bodySmall
                                                         .fontStyle,
                                               ),
-                                              color: Color(0xFF999999),
+                                              color: const Color(0xFF999999),
                                               fontSize: 12,
                                               letterSpacing: 0.0,
                                               fontWeight: FontWeight.w500,
@@ -448,7 +446,7 @@ class _AldeiaWidgetState extends State<AldeiaWidget> {
                                                       .fontStyle,
                                             ),
                                       ),
-                                    ].divide(SizedBox(height: 4)),
+                                    ].divide(const SizedBox(height: 4)),
                                   ),
                                 ),
                                 InkWell(
@@ -462,7 +460,7 @@ class _AldeiaWidgetState extends State<AldeiaWidget> {
                                   child: Column(
                                     mainAxisSize: MainAxisSize.max,
                                     children: [
-                                      Icon(
+                                      const Icon(
                                         Icons.people_rounded,
                                         color: Color(0xFFF38B1C),
                                         size: 28,
@@ -479,7 +477,7 @@ class _AldeiaWidgetState extends State<AldeiaWidget> {
                                                         .bodySmall
                                                         .fontStyle,
                                               ),
-                                              color: Color(0xFFF38B1C),
+                                              color: const Color(0xFFF38B1C),
                                               fontSize: 12,
                                               letterSpacing: 0.0,
                                               fontWeight: FontWeight.w500,
@@ -489,13 +487,13 @@ class _AldeiaWidgetState extends State<AldeiaWidget> {
                                                       .fontStyle,
                                             ),
                                       ),
-                                    ].divide(SizedBox(height: 4)),
+                                    ].divide(const SizedBox(height: 4)),
                                   ),
                                 ),
                               ]
-                                  .divide(SizedBox(width: 40))
-                                  .addToStart(SizedBox(width: 20))
-                                  .addToEnd(SizedBox(width: 20)),
+                                  .divide(const SizedBox(width: 40))
+                                  .addToStart(const SizedBox(width: 20))
+                                  .addToEnd(const SizedBox(width: 20)),
                             ),
                           ),
                         ),

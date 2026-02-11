@@ -1,5 +1,5 @@
 import '/flutter_flow/flutter_flow_util.dart';
-import 'ArtesanatoArgila.dart' show ArtesanatoArgilaWidget;
+import 'artesanato_argila.dart' show ArtesanatoArgilaWidget;
 import 'package:flutter/material.dart';
 
 class ArtesanatoArgilaModel extends FlutterFlowModel<ArtesanatoArgilaWidget> {

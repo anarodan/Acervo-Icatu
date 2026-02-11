@@ -1,5 +1,5 @@
 import '/flutter_flow/flutter_flow_util.dart';
-import 'ArtesanatoCesto.dart' show ArtesanatoCestoWidget;
+import 'artesanato_cesto.dart' show ArtesanatoCestoWidget;
 import 'package:flutter/material.dart';
 
 class ArtesanatoCestoModel extends FlutterFlowModel<ArtesanatoCestoWidget> {
